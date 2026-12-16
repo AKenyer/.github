@@ -20,7 +20,7 @@ A `main` ágra közvetlenül nem pusholunk, és a történetét nem írjuk át (
 ## Kód és dokumentáció
 
 - A kód és a commitok angolul, a felhasználói felület és a dokumentáció magyarul készül.
-- Tartsd be a repó saját szabályait (formázás, tesztek, `CLAUDE.md`). A formázást a CI ellenőrzi.
+- Tartsd be a repó saját szabályait (formázás, tesztek, `AGENTS.md`). A formázást a CI ellenőrzi.
 - Új funkcióhoz és hibajavításhoz tartozzon teszt.
 
 ## GitHub Actions

@@ -12,4 +12,4 @@
 - [ ] Az új vagy megváltozott viselkedéshez van teszt.
 - [ ] Nem került titok (jelszó, token, kulcs) a változásba.
 - [ ] Az új actionöket teljes commit SHA-ra rögzítettem.
-- [ ] A dokumentáció (README, `CLAUDE.md`) naprakész.
+- [ ] A dokumentáció (README, `AGENTS.md`) naprakész.
