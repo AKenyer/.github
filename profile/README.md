@@ -39,8 +39,6 @@ a kódtól a release-ig, a backuptól a monitoringig.
 
 <div align="center">
 
-[Contributing guide](https://github.com/akenyer/.github/blob/main/CONTRIBUTING.md) · [Security policy](https://github.com/akenyer/.github/blob/main/SECURITY.md)
-
 <sub>A repók privátak, csak a szervezet tagjai látják őket. A képeket a <code>scripts/profile-stats.py</code> generálja.</sub>
 
 </div>
