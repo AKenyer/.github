@@ -1,4 +1,6 @@
-<img alt="A Kenyér – Több mint egy pékség..." src="https://raw.githubusercontent.com/akenyer/.github/main/profile/assets/banner.svg" width="100%">
+<picture>
+  <img alt="A Kenyér – Több mint egy pékség..." src="https://raw.githubusercontent.com/akenyer/.github/main/profile/assets/banner.svg" width="100%">
+</picture>
 
 <div align="center">
 
