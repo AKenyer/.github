@@ -23,7 +23,7 @@ a számlák nyilvántartásától a szerverig, amelyen mindez fut.
 
 ## Mit építünk?
 
-| | |
+| Terület | Mit csinál? |
 | --- | --- |
 | 🧾 **Adminisztráció** | Webes felület számlákhoz, cégekhez, termékekhez, rendelésekhez, felhasználókhoz és jogosultságokhoz. |
 | 🛠️ **Üzemeltetés** | A szerver automatizált, megerősített telepítése, frissítése, mentése és felügyelete. |
