@@ -44,10 +44,10 @@ THEMES = {
 STACK = [
     ("Backend", ["Java 25", "Spring Boot 4.1", "Spring Security", "SQLite"]),
     ("Frontend", ["Angular 22", "TypeScript", "Tailwind CSS 4"]),
-    ("Tesztelés", ["JUnit", "Vitest", "Playwright"]),
-    ("Szállítás", ["Docker", "nginx", "GitHub Actions", "GHCR", "cosign"]),
-    ("Üzemeltetés", ["Debian 13", "Ansible", "Cloudflare"]),
-    ("Minőség", ["CodeQL", "Dependabot", "gitleaks", "ansible-lint", "ShellCheck"]),
+    ("Testing", ["JUnit", "Vitest", "Playwright"]),
+    ("Delivery", ["Docker", "nginx", "GitHub Actions", "GHCR", "cosign"]),
+    ("Infrastructure", ["Debian 13", "Ansible", "Cloudflare"]),
+    ("Security & quality", ["CodeQL", "Dependabot", "gitleaks", "ansible-lint", "ShellCheck"]),
 ]
 
 # GitHub linguist colours, so the bar reads like the one on the repository pages.
@@ -146,7 +146,7 @@ def banner_svg(logo: bytes) -> str:
         dotted(x + 2, 184, 770, "#8f8a82"),
         sparkle(784, 184, 9, PAPER),
         f'<text x="{x + 2}" y="214" font-family="{MONO}" font-size="13" letter-spacing="1" '
-        f'fill="#a8a39a">saját szoftver · saját infrastruktúra · saját üzemeltetés</text>',
+        f'fill="#a8a39a">software · infrastructure · operations</text>',
         '</svg>\n',
     ]
     return "".join(parts)
@@ -155,8 +155,8 @@ def banner_svg(logo: bytes) -> str:
 def stack_svg(theme: str) -> str:
     t = THEMES[theme]
     font, pad, gap, row_h = 13, 12, 8, 30
-    label_w, x0, right = 150, 28, WIDTH - 28
-    parts, y = [heading(theme, "AMIVEL DOLGOZUNK")], 64
+    label_w, x0, right = 190, 28, WIDTH - 28
+    parts, y = [heading(theme, "TECH STACK")], 64
     for i, (area, items) in enumerate(STACK):
         if i:
             parts.append(dotted(x0, y - 9, right, t["dots"]))
@@ -173,7 +173,7 @@ def stack_svg(theme: str) -> str:
                          f'font-size="{font}" text-anchor="middle" fill="{t["text"]}">{escape(item)}</text>')
             x += w + gap
         y += row_h + 20
-    title = "Amivel dolgozunk. " + " ".join(f"{a}: {', '.join(i)}." for a, i in STACK)
+    title = "Tech stack. " + " ".join(f"{a}: {', '.join(i)}." for a, i in STACK)
     return card(theme, y + 6, title, "".join(parts))
 
 
@@ -184,10 +184,10 @@ def thousands(n: int) -> str:
 def stats_svg(theme: str, data: dict, updated: str) -> str:
     t = THEMES[theme]
     tiles = [
-        (thousands(data["repos"]), "repó"),
+        (thousands(data["repos"]), "repository"),
         (thousands(data["commits"]), "commit"),
-        (thousands(data["merged"]), "beolvasztott PR"),
-        (thousands(data["runs"]), "automatizált futás"),
+        (thousands(data["merged"]), "merged PR"),
+        (thousands(data["runs"]), "workflow run"),
     ]
     tile_width = WIDTH / len(tiles)
     parts = [heading(theme, "SZÁMOKBAN", f"frissítve: {updated}")]
