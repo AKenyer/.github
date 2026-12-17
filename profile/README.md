@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://avatars.githubusercontent.com/u/307480383?v=4" width="96" alt="A Kenyér logó">
+
 # 🥖 A Kenyér
 
 ### *„Több mint egy pékség...”*
