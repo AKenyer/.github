@@ -6,6 +6,14 @@
 
 <!-- Futtatott tesztek, kézi ellenőrzés lépései. Felületi változásnál képernyőkép. -->
 
+## Mit nem ellenőriztem?
+
+<!-- Ami nem futott vagy nem volt kipróbálható (pl. nincs eszköz, szerver, hitelesítő adat). Ha mindent ellenőriztél, írd: nincs. -->
+
+## Kockázatok és visszaállítás
+
+<!-- Mi romolhat el élesben, és hogyan lehet visszaállni (revert, előző kiadás, migráció visszagörgetése)? -->
+
 ## Ellenőrzőlista
 
 - [ ] A CI zöld.
