@@ -14,8 +14,12 @@ A `main` ágra közvetlenül nem pusholunk, és a történetét nem írjuk át (
 
 ## Commitok
 
-- Az összefoglaló sor angol, felszólító módú, és legfeljebb nagyjából 72 karakter: `Add invoice export`, `Fix lockout for IPv6 clients`.
+- A commitok a [Conventional Commits](https://www.conventionalcommits.org/) formát követik: `<típus>(<hatókör>): <összefoglaló>`, például `feat(invoices): add invoice export`, `fix(auth): fix lockout for IPv6 clients`. A hatókör elhagyható.
+- Típusok: `feat`, `fix`, `docs`, `refactor`, `perf`, `test`, `build`, `ci`, `chore`, `revert`. Visszafelé nem kompatibilis változásnál `!` a típus után (`feat!: …`), és a törzsben `BREAKING CHANGE:` sor.
+- Az összefoglaló angol, felszólító módú, kisbetűvel kezdődik, nincs a végén pont, és a sor legfeljebb nagyjából 72 karakter.
 - Ha kell, egy üres sor után írd le, *miért* változott valami.
+- A squash merge commit a pull request címét kapja, ezért a PR címe is ezt a formát kövesse.
+- A korábbi, régi formájú commitokat nem írjuk át.
 
 ## Kód és dokumentáció
 
