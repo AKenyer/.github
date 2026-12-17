@@ -1,0 +1,60 @@
+{
+  "banner": {
+    "alt": "A Kenyér – Több mint egy pékség...",
+    "title": "A KENYÉR",
+    "motto": "Több mint egy pékség...",
+    "tagline": "software · infrastructure · operations"
+  },
+  "intro": {
+    "lead": "Egy pékség, amely a saját szoftvereit is maga fejleszti.",
+    "lines": [
+      "Full-stack webalkalmazásokat építünk a mindennapi munkához, és a teljes infrastruktúrát is mi üzemeltetjük:",
+      "a kódtól a release-ig, a backuptól a monitoringig."
+    ]
+  },
+  "stack": {
+    "title": "TECH STACK",
+    "alt": "Tech stack",
+    "empty": "Még nincs felismert technológia."
+  },
+  "how_we_work": {
+    "heading": "✦ Hogyan dolgozunk",
+    "items": [
+      {
+        "title": "Security by default.",
+        "text": "Secret soha nem kerül a kódba, minden hozzáférés a least privilege elvét követi, a container image-eket cosign-nal aláírjuk, és a szerver csak signed image-et futtat."
+      },
+      {
+        "title": "Infrastructure as Code.",
+        "text": "A szervereket Ansible playbookok állítják be és tartják karban; a tesztelés, a release, a deployment és a backup automatizált, manuális lépés nélkül."
+      },
+      {
+        "title": "Pull request workflow.",
+        "text": "Minden változás pull requestben érkezik, és csak zöld CI pipeline, CodeQL static analysis és secret scanning után kerül a `main` branchre. A commitok a Conventional Commits szabványt követik."
+      },
+      {
+        "title": "Tested quality.",
+        "text": "Unit, integration és end-to-end tesztek, commit SHA-ra és hash-re pinnelt dependency-k, a frissítéseket a Dependabot hozza."
+      }
+    ]
+  },
+  "stats": {
+    "title": "SZÁMOKBAN",
+    "alt": "Számokban",
+    "updated": "frissítve: {date}",
+    "tiles": {
+      "repositories": {"label": "repository", "note": "{private} privát · {public} nyilvános"},
+      "projects": {"label": "aktív projekt", "note": "saját, nem archivált"},
+      "commits": {"label": "commit", "note": "az elmúlt 12 hónapban"},
+      "languages": {"label": "nyelv", "note": "az aktív projektekben"}
+    }
+  },
+  "languages": {
+    "title": "NYELVEK",
+    "alt": "Nyelvek",
+    "note": "A GitHub nyelvi statisztikája alapján, amely a YAML-t (Ansible) nem számolja.",
+    "other": "Egyéb",
+    "empty": "Még nincs kód."
+  },
+  "footer": "A repók privátak, csak a szervezet tagjai látják őket. A profilt a `scripts/profile.py` frissíti naponta; a privát repókból csak összesített számok és a felismert technológiák kerülnek ide."
+}
