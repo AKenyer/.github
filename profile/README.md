@@ -1,52 +1,39 @@
+<img alt="A Kenyér – Több mint egy pékség..." src="https://raw.githubusercontent.com/akenyer/.github/main/profile/assets/banner.svg" width="100%">
+
 <div align="center">
 
-<img src="https://avatars.githubusercontent.com/u/307480383?v=4" width="96" alt="A Kenyér logó">
-
-# 🥖 A Kenyér
-
-### *„Több mint egy pékség...”*
-
-Saját fejlesztésű szoftverek, amelyek a pékség mindennapi munkáját segítik:<br>
-a számlák nyilvántartásától a szerverig, amelyen mindez fut.
+**Egy pékség, amely a saját szoftvereit is maga készíti.**<br>
+Webes alkalmazásokat fejlesztünk a mindennapi munkához, és mi üzemeltetjük a szervereket is, amelyeken futnak:<br>
+a kódtól a kiadásig, a mentéstől a felügyeletig.
 
 </div>
 
 <br>
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/akenyer/.github/main/profile/assets/stack-dark.svg">
+  <img alt="Amivel dolgozunk. Backend: Java 25, Spring Boot 4.1, Spring Security, SQLite. Frontend: Angular 22, TypeScript, Tailwind CSS 4. Tesztelés: JUnit, Vitest, Playwright. Szállítás: Docker, nginx, GitHub Actions, GHCR, cosign. Üzemeltetés: Debian 13, Ansible, Cloudflare. Minőség: CodeQL, Dependabot, gitleaks, ansible-lint, ShellCheck." src="https://raw.githubusercontent.com/akenyer/.github/main/profile/assets/stack-light.svg" width="100%">
+</picture>
+
+## ✦ Hogyan dolgozunk
+
+**Biztonság alapból.** A titkok soha nem kerülnek a kódba, a hozzáférés a legkisebb szükséges jogosultságra szól, a konténerképeket aláírjuk, és a szerver csak aláírt képet indít el.
+
+**Minden automatizált.** A szervereket Ansible állítja be és tartja karban; a tesztek, a kiadás, a frissítés és a mentés gépi, kézi lépés nélkül.
+
+**Átlátható változások.** Minden változás pull requestben érkezik, és csak zöld CI, CodeQL-elemzés és titokkeresés után kerül a `main` ágra. A commitok a Conventional Commits formát követik.
+
+**Mért minőség.** Unit-, integrációs és végponttól végpontig tartó tesztek, commit SHA-ra és hash-re rögzített függőségek, a frissítéseket a Dependabot hozza.
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/akenyer/.github/main/profile/assets/stats-dark.svg">
-  <img alt="A Kenyér számokban: 15 kiadás, legutóbbi kiadás v1.8.1, 63 beolvasztott pull request, 222 automatikus backend-teszt." src="https://raw.githubusercontent.com/akenyer/.github/main/profile/assets/stats-light.svg" width="100%">
+  <img alt="Számokban: 3 repó, 90 commit, 73 beolvasztott pull request, 477 automatizált futás." src="https://raw.githubusercontent.com/akenyer/.github/main/profile/assets/stats-light.svg" width="100%">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/akenyer/.github/main/profile/assets/languages-dark.svg">
-  <img alt="Nyelvek: TypeScript 63,6%, Java 30,1%, HTML 2,9%, CSS 1,5%, Jinja 0,9%, Shell 0,7%, JavaScript 0,3%, Dockerfile 0,1%." src="https://raw.githubusercontent.com/akenyer/.github/main/profile/assets/languages-light.svg" width="100%">
+  <img alt="A kód nyelvi megoszlása a GitHub statisztikája szerint." src="https://raw.githubusercontent.com/akenyer/.github/main/profile/assets/languages-light.svg" width="100%">
 </picture>
-
-## Mit építünk?
-
-| Terület | Mit csinál? |
-| --- | --- |
-| 🧾 **Adminisztráció** | Webes felület számlákhoz, cégekhez, termékekhez, rendelésekhez, felhasználókhoz és jogosultságokhoz. |
-| 🛠️ **Üzemeltetés** | A szerver automatizált, megerősített telepítése, frissítése, mentése és felügyelete. |
-
-## Technológiák
-
-| Terület | Eszközök |
-| --- | --- |
-| **Backend** | Java 25 · Spring Boot 4.1 · Spring Security · SQLite |
-| **Frontend** | Angular 22 · TypeScript · Tailwind CSS 4 |
-| **Tesztelés** | JUnit · Vitest · Playwright |
-| **Szállítás** | Docker · nginx · GitHub Actions · GitHub Container Registry |
-| **Üzemeltetés** | Debian 13 · Ansible · Cloudflare |
-| **Minőség és biztonság** | CodeQL · Dependabot · gitleaks · ansible-lint |
-
-## Hogyan dolgozunk?
-
-- **Minden változás pull requestben érkezik**, és csak zöld CI, CodeQL-elemzés és titokkeresés után olvasztjuk be a `main` ágra.
-- **Rögzített ellátási lánc**: a GitHub Actionök teljes commit SHA-ra, a Python-csomagok hash-re rögzítve, a függőségeket a Dependabot frissíti.
-- **Kiszámítható kiadások**: a `main` a fejlesztői környezetbe kerül, az éles oldal csak címkézett kiadásból frissül, előtte automatikus mentéssel.
-- **Magyar felület**, angol nyelvű kód és commitok.
 
 <br>
 
@@ -54,6 +41,6 @@ a számlák nyilvántartásától a szerverig, amelyen mindez fut.
 
 [Hozzájárulási útmutató](https://github.com/akenyer/.github/blob/main/CONTRIBUTING.md) · [Biztonsági irányelvek](https://github.com/akenyer/.github/blob/main/SECURITY.md)
 
-<sub>A repók privátak, csak a szervezet tagjai látják őket. A statisztikákat a <code>scripts/profile-stats.py</code> rajzolja.</sub>
+<sub>A repók privátak, csak a szervezet tagjai látják őket. A képeket a <code>scripts/profile-stats.py</code> rajzolja.</sub>
 
 </div>
