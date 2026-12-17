@@ -1,6 +1,6 @@
 # Hozzájárulási útmutató
 
-Ez az útmutató az AKenyer szervezet minden repójára vonatkozik, hacsak a repó saját `CONTRIBUTING.md` fájlja mást nem mond.
+Ez az útmutató az akenyer szervezet minden repójára vonatkozik, hacsak a repó saját `CONTRIBUTING.md` fájlja mást nem mond.
 
 ## Munkafolyamat
 

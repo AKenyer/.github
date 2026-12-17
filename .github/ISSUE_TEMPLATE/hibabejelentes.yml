@@ -4,7 +4,7 @@ labels: [bug]
 body:
   - type: markdown
     attributes:
-      value: Biztonsági hibát ne itt jelezz, hanem [privát bejelentésként](https://github.com/AKenyer/.github/security/advisories/new).
+      value: Biztonsági hibát ne itt jelezz, hanem [privát bejelentésként](https://github.com/akenyer/.github/security/advisories/new).
   - type: textarea
     id: leiras
     attributes:
