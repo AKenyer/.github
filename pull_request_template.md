@@ -1,6 +1,6 @@
 ## Mi változik és miért?
 
-<!-- Röviden: mit old meg ez a PR? Ha van hozzá issue, hivatkozz rá (pl. Closes #12). -->
+<!-- Röviden: mit old meg ez a PR? Ha van hozzá ticket, hivatkozz rá. -->
 
 ## Hogyan teszteltem?
 

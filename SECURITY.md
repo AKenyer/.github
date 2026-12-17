@@ -2,9 +2,7 @@
 
 ## Sérülékenység bejelentése
 
-Ha biztonsági hibát találsz az akenyer szervezet bármelyik repójában vagy az általunk üzemeltetett szolgáltatásokban, **ne nyiss róla nyilvános issue-t, pull requestet vagy vitát**.
-
-Jelezd privátban a GitHub biztonsági bejelentő felületén:
+Ha biztonsági hibát találsz az akenyer szervezet bármelyik repójában vagy az általunk üzemeltetett szolgáltatásokban, jelezd privátban a GitHub biztonsági bejelentő felületén:
 **https://github.com/akenyer/.github/security/advisories/new**
 
 A bejelentést csak te és a szervezet karbantartói látjátok. Sokat segít, ha leírod:
