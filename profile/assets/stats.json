@@ -47,13 +47,54 @@
     {
       "category": "Backend",
       "items": [
-        "Java"
+        "Java",
+        "Spring Boot",
+        "Spring Security",
+        "SQLite"
       ]
     },
     {
       "category": "Frontend",
       "items": [
-        "TypeScript"
+        "Angular",
+        "TypeScript",
+        "Tailwind CSS"
+      ]
+    },
+    {
+      "category": "Testing",
+      "items": [
+        "JUnit",
+        "Vitest",
+        "Playwright"
+      ]
+    },
+    {
+      "category": "Delivery",
+      "items": [
+        "Docker",
+        "nginx",
+        "GitHub Actions",
+        "GHCR",
+        "cosign"
+      ]
+    },
+    {
+      "category": "Infrastructure",
+      "items": [
+        "Debian",
+        "Ansible",
+        "Cloudflare"
+      ]
+    },
+    {
+      "category": "Security & quality",
+      "items": [
+        "CodeQL",
+        "Dependabot",
+        "gitleaks",
+        "ansible-lint",
+        "ShellCheck"
       ]
     }
   ]

@@ -16,7 +16,7 @@ a kódtól a release-ig, a backuptól a monitoringig.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/akenyer/.github/main/profile/assets/stack-dark.svg">
-  <img alt="Tech stack. Backend: Java. Frontend: TypeScript." src="https://raw.githubusercontent.com/akenyer/.github/main/profile/assets/stack-light.svg" width="100%">
+  <img alt="Tech stack. Backend: Java, Spring Boot, Spring Security, SQLite. Frontend: Angular, TypeScript, Tailwind CSS. Testing: JUnit, Vitest, Playwright. Delivery: Docker, nginx, GitHub Actions, GHCR, cosign. Infrastructure: Debian, Ansible, Cloudflare. Security &amp; quality: CodeQL, Dependabot, gitleaks, ansible-lint, ShellCheck." src="https://raw.githubusercontent.com/akenyer/.github/main/profile/assets/stack-light.svg" width="100%">
 </picture>
 
 ## ✦ Hogyan dolgozunk
