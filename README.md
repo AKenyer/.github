@@ -1,10 +1,10 @@
 # .github
 
-Az AKenyer szervezet közös beállításai.
+Az akenyer szervezet közös beállításai.
 
 | Fájl | Szerep |
 | --- | --- |
-| `profile/README.md` | A szervezet nyilvános profiloldala (github.com/AKenyer). |
+| `profile/README.md` | A szervezet nyilvános profiloldala (github.com/akenyer). |
 | `SECURITY.md` | Biztonsági irányelvek és a sérülékenységek bejelentése. |
 | `CONTRIBUTING.md` | Hozzájárulási útmutató. |
 | `pull_request_template.md` | Pull request sablon. |
