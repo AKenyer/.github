@@ -31,7 +31,7 @@ a kódtól a release-ig, a backuptól a monitoringig.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/akenyer/.github/main/profile/assets/stats-dark.svg">
-  <img alt="Számokban: 3 repository (2 privát · 1 nyilvános), 2 aktív projekt (saját, nem archivált), 76 commit (az elmúlt 12 hónapban), 8 nyelv (az aktív projektekben); frissítve: 2026. 12. 17." src="https://raw.githubusercontent.com/akenyer/.github/main/profile/assets/stats-light.svg" width="100%">
+  <img alt="Számokban: 3 repository (2 privát · 1 nyilvános), 2 aktív projekt (saját, nem archivált), 83 commit (az elmúlt 12 hónapban), 8 nyelv (az aktív projektekben); frissítve: 2026. 12. 18." src="https://raw.githubusercontent.com/akenyer/.github/main/profile/assets/stats-light.svg" width="100%">
 </picture>
 
 <picture>
